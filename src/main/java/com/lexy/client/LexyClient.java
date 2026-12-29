@@ -42,7 +42,7 @@ public final class LexyClient implements ClientModInitializer {
  public static int maxHudWidgets=5;
  public static int hudStyle=0; // 0 flat, 1 outline, 2 text-only
  public static int localMusicVolume=65; public static boolean localMusicLoop=false;
- public static final int[] ACCENTS = {0xFFE0E0E0,0xFFBDBDBD,0xFF999999,0xFF777777,0xFFCCCCCC,0xFFAAAAAA};
+ public static final int[] ACCENTS = {0xFFFF4058,0xFF4B9BFF,0xFFE64D72,0xFF55C8FF,0xFFFF704F,0xFF6CAEFF};
  public static final net.minecraft.util.Identifier ICON_ATLAS = new net.minecraft.util.Identifier("lexy-client", "textures/gui/icons.png");
  private static boolean welcomeShown = false;
  public static int accent(){return ACCENTS[Math.floorMod(accentChoice,ACCENTS.length)];}
