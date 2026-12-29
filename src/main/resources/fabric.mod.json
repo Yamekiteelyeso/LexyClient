@@ -3,7 +3,7 @@
   "id": "lexy-client",
   "version": "${version}",
   "name": "LexyClient",
-  "description": "LexyClient 4.1 Studio UI rework: original dark module dashboard, profiles, themes and real game utilities.",
+  "description": "Lexy Client: original red-and-blue PvP HUD, visual customization, performance tools and local profiles.",
   "environment": "client",
   "entrypoints": {
     "client": [
