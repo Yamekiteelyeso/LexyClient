@@ -10,15 +10,15 @@ import java.util.*;
 public final class LexyTheme {
     private LexyTheme() {}
     public record Palette(String name, int accent, int accentSoft, int background, int sidebar, int card, int border) {}
-    // Seven neutral finishes: no saturated UI colors, even on migrated profiles.
+    // Lexy identity: deep red and electric blue accents on restrained dark surfaces.
     private static final Palette[] PALETTES = {
-        new Palette("Obsidian", 0xFFE0E0E0,0xFF282828,0xFF080808,0xFF0F0F0F,0xFF191919,0xFF363636),
-        new Palette("Graphite", 0xFFCDCDCD,0xFF323232,0xFF101010,0xFF181818,0xFF242424,0xFF414141),
-        new Palette("Carbon",   0xFFB7B7B7,0xFF292929,0xFF0C0C0C,0xFF131313,0xFF1D1D1D,0xFF343434),
-        new Palette("Onyx",     0xFFF0F0F0,0xFF242424,0xFF050505,0xFF0B0B0B,0xFF151515,0xFF303030),
-        new Palette("Stone",    0xFFD0D0D0,0xFF383838,0xFF141414,0xFF202020,0xFF292929,0xFF494949),
-        new Palette("Ash",      0xFFBCBCBC,0xFF303030,0xFF0D0D0D,0xFF171717,0xFF222222,0xFF404040),
-        new Palette("Titanium", 0xFFE3E3E3,0xFF333333,0xFF101010,0xFF1C1C1C,0xFF292929,0xFF4B4B4B)
+        new Palette("Lexy Pulse", 0xFFFF4058,0xFF183C68,0xFF08090D,0xFF10131B,0xFF191E2A,0xFF343C50),
+        new Palette("Blue Shift", 0xFF4B9BFF,0xFF17365A,0xFF080A10,0xFF101722,0xFF192536,0xFF344A65),
+        new Palette("Crimson", 0xFFFF5268,0xFF51202C,0xFF0B080B,0xFF181015,0xFF241820,0xFF50303C),
+        new Palette("Duality", 0xFF6CAEFF,0xFF562638,0xFF090A0F,0xFF11141D,0xFF1B202D,0xFF3B4358),
+        new Palette("Ember", 0xFFFF704F,0xFF4B2630,0xFF0D0909,0xFF1A1112,0xFF27191B,0xFF503438),
+        new Palette("Glacier", 0xFF55C8FF,0xFF1D4260,0xFF070B10,0xFF101923,0xFF182735,0xFF344F68),
+        new Palette("Nightfall", 0xFFE64D72,0xFF263B70,0xFF08090F,0xFF111321,0xFF1A1D30,0xFF3B3F61)
     };
     private static final Path ROOT=FabricLoader.getInstance().getConfigDir();
     private static final Path PREFS=ROOT.resolve("lexy-ui-v4.json");
